@@ -77,6 +77,7 @@
     unifont
     unifont_upper
     font-awesome
+    cozette
   ];
   fonts.enableDefaultPackages = true;
 
