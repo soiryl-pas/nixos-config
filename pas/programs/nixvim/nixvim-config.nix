@@ -273,7 +273,7 @@
       event = [
         "Filetype"
       ];
-      pattern = [ "nix" "haskell" ];
+      pattern = [ "nix" "haskell" "scheme" ];
     }
 
     {
@@ -406,6 +406,7 @@
         python
         html
         css
+        scheme
       ];
       settings = {
         ensure_installed = [
