@@ -5,9 +5,9 @@
     enable = true;
     themeFile = "Dracula";
     font = {
-      name = "CozetteVector";
+      name = "Cozette";
       size = osConfig.custom.kitty-font-size;
-      package = pkgs.cozette;
+      #package = pkgs.cozette;
     };
     settings = {
       #modify_font = "cell_width 50%";

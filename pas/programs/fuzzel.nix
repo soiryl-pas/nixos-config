@@ -17,7 +17,7 @@
     };
 
     main = {
-      font = "Unifont:size=12";
+      font = "CozetteCrossedSeven:size=12";
       width = 45;
     };
   };
