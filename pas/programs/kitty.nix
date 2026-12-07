@@ -5,7 +5,7 @@
     enable = true;
     themeFile = "Dracula";
     font = {
-      name = "CozetteCrossedSeven";
+      name = "CozetteCrossedSevenVector";
       size = osConfig.custom.kitty-font-size;
       package = pkgs.cozette;
     };
@@ -16,7 +16,7 @@
   };
 
   fonts.fontconfig.configFile = {
-    cozette-crossed-seven-add-spacing = {
+    cozette-crossed-seven-vector-add-spacing = {
       enable = true;
       priority = 5;
       # From the kitty documentation
@@ -26,10 +26,10 @@
 <fontconfig>
 <match target="scan">
     <test name="family">
-        <string>CozetteCrossedSeven</string>
+        <string>CozetteCrossedSevenVector</string>
     </test>
-    <edit name="scalable">
-        <bool>True</bool>
+    <edit name="spacing">
+        <int>100</int>
     </edit>
 </match>
 </fontconfig> 
