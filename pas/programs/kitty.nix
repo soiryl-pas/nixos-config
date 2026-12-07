@@ -5,16 +5,17 @@
     enable = true;
     themeFile = "Dracula";
     font = {
-      name = "CozetteCrossedSevenVector";
+      #name = "CozetteCrossedSevenVector";
+      name = "Unifont";
       size = osConfig.custom.kitty-font-size;
-      package = pkgs.cozette;
     };
     settings = {
-      #modify_font = "cell_width 50%";
+      modify_font = "cell_width 50%";
       cursor = "#c981ef";
     };
   };
 
+  /*
   fonts.fontconfig.configFile = {
     cozette-crossed-seven-vector-add-spacing = {
       enable = true;
@@ -29,13 +30,14 @@
         <string>CozetteCrossedSevenVector</string>
     </test>
     <edit name="spacing">
-        <int>90</int>
+        <int>100</int>
     </edit>
 </match>
 </fontconfig> 
       '';
     };
   };
+  */
 
   /*
   programs.alacritty = {
