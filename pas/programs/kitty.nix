@@ -29,7 +29,7 @@
         <string>CozetteCrossedSevenVector</string>
     </test>
     <edit name="spacing">
-        <int>100</int>
+        <int>90</int>
     </edit>
 </match>
 </fontconfig> 
