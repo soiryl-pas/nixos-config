@@ -5,11 +5,12 @@
     enable = true;
     themeFile = "Dracula";
     font = {
-      name = "Unifont";
+      name = "CozetteCrossedSevenVector";
       size = osConfig.custom.kitty-font-size;
+      package = pkgs.cozette;
     };
     settings = {
-      modify_font = "cell_width 50%";
+      #modify_font = "cell_width 50%";
       cursor = "#c981ef";
     };
   };
