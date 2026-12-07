@@ -28,9 +28,6 @@
     <test name="family">
         <string>CozetteCrossedSeven</string>
     </test>
-    <edit name="outline">
-        <bool>True</bool>
-    </edit>
     <edit name="scalable">
         <bool>True</bool>
     </edit>
