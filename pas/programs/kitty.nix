@@ -5,7 +5,7 @@
     enable = true;
     themeFile = "Dracula";
     font = {
-      name = "CozetteCrossedSevenVector";
+      name = "Cozette";
       size = osConfig.custom.kitty-font-size;
       package = pkgs.cozette;
     };
