@@ -34,7 +34,7 @@
 
     kooha
     foliate
-    zotero
+    #zotero
   ] ++ [
     inputs.zen-browser.packages."${system}".default
   ];

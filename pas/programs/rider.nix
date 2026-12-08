@@ -11,7 +11,7 @@ let
   extra-lib = with pkgs; [
   ];
 
-  rider = pkgs.jetbrains.rider.overrideAttrs (prev: {
+  rider = pkgs.rider.overrideAttrs (prev: {
     postInstall = ''
       # Extra tools and libraries for rider
       mv $out/bin/rider $out/bin/.rider-toolless
@@ -22,5 +22,5 @@ let
     '' + prev.postInstall or "";
   });
 in {
-  home.packages = [ rider ];
+  #home.packages = [ rider ];
 }

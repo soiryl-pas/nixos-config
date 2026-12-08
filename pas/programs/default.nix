@@ -66,7 +66,7 @@
     kooha
     foliate
     gimp3
-    zotero
+    #zotero
     tn5250
   ] ++ [
     inputs.zen-browser.packages."${system}".default
