@@ -74,6 +74,7 @@
   fonts.packages = with pkgs; [
     noto-fonts
     noto-fonts-cjk-sans
+    nerd-fonts.noto
     unifont
     unifont_upper
     font-awesome

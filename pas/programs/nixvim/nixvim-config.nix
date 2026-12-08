@@ -375,7 +375,7 @@
     dap-ui.enable = true;
     dap-python.enable = true;
 
-    #web-devicons.enable = true;
+    web-devicons.enable = true;
     image.enable = true;
     direnv.enable = true;
 
