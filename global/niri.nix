@@ -41,6 +41,7 @@ in {
 
       sessionVariables = {
         QT_QPA_PLATFORMTHEME = "kde";
+        _JAVA_AWT_WM_NONREPARENTING = 1;
       };
     };
 
@@ -71,6 +72,7 @@ in {
     };
 
     nixpkgs.overlays = [
+      /*
       (final: prev: {
         ghidra = prev.symlinkJoin {
           passthru = prev.ghidra.passthru // {
@@ -88,6 +90,7 @@ in {
           '';
         };
       })
+      */
     ];
   };
 }
