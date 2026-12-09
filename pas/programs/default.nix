@@ -32,7 +32,9 @@
     aseprite
     godot_4-mono
     okteta
-    ghidra
+    (ghidra.withExtensions (p: [ # For some reason, custom exts are not in p? TODO: Override in ghidra
+      pkgs.ghidra-extensions.gamecube-loader
+    ]))
     rizin
     imhex
     /*

@@ -36,6 +36,22 @@
         "type": "github"
       }
     },
+    "ghidra-ext": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "subflakes/ghidra-ext",
+        "type": "path"
+      },
+      "original": {
+        "path": "subflakes/ghidra-ext",
+        "type": "path"
+      },
+      "parent": []
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -276,6 +292,7 @@
     },
     "root": {
       "inputs": {
+        "ghidra-ext": "ghidra-ext",
         "home-manager": "home-manager",
         "nix-alien": "nix-alien",
         "nix-index-database": "nix-index-database_2",

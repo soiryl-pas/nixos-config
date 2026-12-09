@@ -27,6 +27,11 @@
       url = ./subflakes/tn5250;
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    ghidra-ext = {
+      url = ./subflakes/ghidra-ext;
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs @ {
@@ -39,6 +44,7 @@
     nix-alien,
     nixos-hardware,
     tn5250,
+    ghidra-ext,
     ...
   }:
   let
@@ -46,6 +52,7 @@
       config.allowUnfree = true;
       overlays = [
         tn5250.overlays.default
+        ghidra-ext.overlays.default
       ];
     };
   in {

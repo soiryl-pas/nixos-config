@@ -1,0 +1,16 @@
+diff --git a/src/main/java/gamecubeloader/analyzer/CodeWarriorDemanglerAnalyzer.java b/src/main/java/gamecubeloader/analyzer/CodeWarriorDemanglerAnalyzer.java
+index 2087406..dbb75a9 100644
+--- a/src/main/java/gamecubeloader/analyzer/CodeWarriorDemanglerAnalyzer.java
++++ b/src/main/java/gamecubeloader/analyzer/CodeWarriorDemanglerAnalyzer.java
+@@ -20,10 +20,9 @@ public class CodeWarriorDemanglerAnalyzer extends AbstractDemanglerAnalyzer {
+         "After a function is created, this analyzer will attempt to demangle " +
+             "the name and apply datatypes to parameters.";
+ 
+-    private CodeWarriorDemangler demangler = new CodeWarriorDemangler();
+-
+     public CodeWarriorDemanglerAnalyzer() {
+         super(NAME, DESCRIPTION);
++        this.demangler = new CodeWarriorDemangler();
+         setDefaultEnablement(true);
+     }
+ 
