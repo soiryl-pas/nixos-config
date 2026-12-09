@@ -73,7 +73,12 @@ in {
     nixpkgs.overlays = [
       (final: prev: {
         ghidra = prev.symlinkJoin {
-          inherit (prev.ghidra) passthru;
+          passthru = prev.ghidra.passthru // {
+            withExtensions = f: prev.symlinkJoin {
+              name = "ghidra-nonreparenting-with-extensions";
+              paths = [ final.ghidra (prev.ghidra.withExtensions f) ];
+            };
+          };
           name = "ghidra-nonreparenting";
           paths = [ prev.ghidra ];
           nativeBuildInputs = [ prev.makeWrapper ];
