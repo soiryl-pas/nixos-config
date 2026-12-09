@@ -32,10 +32,10 @@
 
   systemd = {
     settings.Manager = {
-      DefaultTimeoutStopSec = "15s";
+      DefaultTimeoutStopSec = 15;
     };
-    user.extraConfig = ''
-      DefaultTimeoutStopSec=15s
-    '';
+    user.settings.Manager = {
+      DefaultTimeoutStopSec = 15;
+    };
   };
 }

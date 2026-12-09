@@ -2,6 +2,7 @@
   buildGhidraExtension,
   fetchFromGitHub,
   gradle,
+  ghidra,
 }:
 let
 in buildGhidraExtension (finalAttrs: {
@@ -20,22 +21,9 @@ in buildGhidraExtension (finalAttrs: {
     data = ./deps.json;
   };
 
-  # Patch the gradle hooks to use local gradlew with new version
-  # https://github.com/NixOS/nixpkgs/blob/nixos-26.11/pkgs/development/tools/build-managers/gradle/setup-hook.sh
-  /*
-  buildPhase = ''
-    runHook preBuild
-    ./gradlew ${enableParallelBuilding:+--parallel} ${gradleBuildTask:-assemble}
-    runHook postBuild
+  postFixup = ''
+    ${ghidra}/lib/ghidra/Ghidra/Features/Decompiler/os/linux_x86_64/sleigh -a $out
   '';
-
-  gradleUpdateScript = ''
-    runHook preBuild
-    runHook preGradleUpdate
-    ./gradlew ${enableParallelBuilding:+--parallel} ${gradleUpdateTask:-nixDownloadDeps}
-    runHook postGradleUpdate
-  '';
-  */
 
   patches = [
     ./codewarrior-demangler-nullpointerexception.patch

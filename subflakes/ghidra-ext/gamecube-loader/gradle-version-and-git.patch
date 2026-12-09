@@ -1,32 +1,23 @@
-diff --git a/build.gradle b/build.gradle.patched
-index 63c0648..0389746 100644
+diff --git a/build.gradle b/build.gradle
+index 63c0648..1ae0fbf 100644
 --- a/build.gradle
 +++ b/build.gradle
-@@ -35,17 +35,8 @@ else {
- def DISTRIBUTION_DIR = file("dist")
+@@ -36,16 +36,11 @@ def DISTRIBUTION_DIR = file("dist")
  def PATH_IN_ZIP = "${project.name}"
  
--def getGitHash = {
+ def getGitHash = {
 -    def stdout = new ByteArrayOutputStream()
 -    exec {
 -        commandLine 'git', 'rev-parse', '--short', 'HEAD'
 -        standardOutput = stdout
 -    }
 -    return stdout.toString().trim()
--}
--
++    return "nix"
+ }
+ 
  wrapper {
 -    gradleVersion = '8.10.2'
 +    gradleVersion = '9.9.2'
      distributionType = Wrapper.DistributionType.BIN
  }
  
-@@ -64,7 +55,7 @@ dependencies {
- }
- 
- buildExtension {
--    archiveBaseName = "${project.name}-${project.version}-${getGitHash()}-Ghidra_${ghidra_version}".replace(' ', '_')
-+    archiveBaseName = "${project.name}-${project.version}-Ghidra_${ghidra_version}".replace(' ', '_')
-     archiveExtension = 'zip'
-     destinationDirectory = DISTRIBUTION_DIR
-     version ''
