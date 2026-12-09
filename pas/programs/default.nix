@@ -32,7 +32,7 @@
     aseprite
     godot_4-mono
     okteta
-    (ghidra.withExtensions (p: [ # For some reason, custom exts are not in p? TODO: Override in ghidra
+    (ghidra.withExtensions (p: [
       pkgs.ghidra-extensions.gamecube-loader
     ]))
     rizin

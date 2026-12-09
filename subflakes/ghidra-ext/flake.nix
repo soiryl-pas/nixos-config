@@ -11,12 +11,15 @@
     pkgs = import nixpkgs { inherit system; };
 
     ext-paths = [
-      ./gamecube-loader.nix
+      ./gamecube-loader
     ];
 
-    exts = builtins.map (file: pkgs.callPackage file { inherit (pkgs.ghidra) buildGhidraExtension; }) ext-paths;
+    exts = builtins.map (file: pkgs.callPackage file {
+      inherit (pkgs.ghidra) buildGhidraExtension;
+    }) ext-paths;
     exts-attrs = builtins.listToAttrs (builtins.map (drv: { name = drv.pname; value = drv; }) exts);
   in {
+    packages.${system} = exts-attrs;
     overlays.default = _final: prev: {
       ghidra-extensions = prev.ghidra-extensions // exts-attrs;
     };
