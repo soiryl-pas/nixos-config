@@ -32,17 +32,11 @@
     aseprite
     godot_4-mono
     okteta
-    (pkgs.symlinkJoin {
-      name = "ghidra-all";
-      paths = [
-        ghidra
-        (ghidra.withExtensions (p: [
-          #p.gamecube-loader
-          pkgs.ghidra-extensions.gamecube-loader
-          p.sleighdevtools
-        ]))
-      ];
-    })
+    (ghidra.withExtensions (p: [
+      #p.gamecube-loader
+      pkgs.ghidra-extensions.gamecube-loader
+      p.sleighdevtools
+    ]))
     /*
     (ghidra.withExtensions (p: [
       #p.gamecube-loader
