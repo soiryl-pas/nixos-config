@@ -32,16 +32,12 @@
     aseprite
     godot_4-mono
     okteta
-    (pkgs.symlinkJoin {
-      name = "ghidra-all";
-      paths = [
-        ghidra
-        (ghidra.withExtensions (p: [
-          pkgs.ghidra-extensions.gamecube-loader
-        ]))
-      ];
-    })
-    #ghidra
+    /*
+    (ghidra.withExtensions (p: [
+      pkgs.ghidra-extensions.gamecube-loader
+    ]))
+    */
+    ghidra
     rizin
     imhex
     /*
