@@ -33,8 +33,7 @@
     godot_4-mono
     okteta
     (ghidra.withExtensions (p: [
-      #p.gamecube-loader
-      pkgs.ghidra-extensions.gamecube-loader
+      #pkgs.ghidra-extensions.gamecube-loader
       p.sleighdevtools
     ]))
     /*
