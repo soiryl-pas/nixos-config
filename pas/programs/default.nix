@@ -8,7 +8,7 @@
     ./nixvim
     ./fuzzel.nix
     ./hyfetch.nix
-    ./ghidra.nix
+    #./ghidra.nix
   ];
 
   home.packages = with pkgs; [
