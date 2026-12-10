@@ -29,9 +29,11 @@ in buildGhidraExtension (finalAttrs: {
   postFixup = ''
     ${ghidra}/lib/ghidra/support/sleigh -a $out
 
-    zip -u dist/*.zip $out/lib/ghidra/Ghidra/Extensions
+    cd $out/lib/ghidra/Ghidra/Extensions
+    zip -rv ${finalAttrs.pname}.zip ./*
     mkdir -p $out/lib/ghidra/Extensions/Ghidra
-    cp dist/*.zip $out/lib/ghidra/Extensions/Ghidra
+    mv -vt $out/lib/ghidra/Extensions/Ghidra ./*.zip
+    cd -
   '';
 
   patches = [
