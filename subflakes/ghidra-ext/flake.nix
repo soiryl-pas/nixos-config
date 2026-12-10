@@ -24,7 +24,7 @@
       ghidra,
       symlinkJoin,
       makeBinaryWrapper,
-      writeTextFile,
+      #writeTextFile,
       python3,
       lib,
     }: extension-list: symlinkJoin {
@@ -50,6 +50,7 @@
       '';
     };
     */
+    /*
     ghidra-with-extensions = {
       ghidra,
       symlinkJoin,
@@ -59,6 +60,19 @@
         ghidra
       ] ++ extension-list;
     };
+    */
+    ghidra-with-extensions =
+    let
+      fixup-per-extension = extension: ''
+        ln -s "${extension}/lib/ghidra/Ghidra/Extensions/${extension.pname}" "$out/lib/ghidra/Ghidra/Extensions/${extension.pname}"
+      '';
+    in {
+      ghidra,
+      lib,
+    }: extension-list: ghidra.overrideAttrs (_final: prev: {
+      pname = "ghidra-with-extensions";
+      postFixup = prev.postFixup + (lib.strings.join "\n" (map fixup-per-extension extension-list));
+    });
   in {
     packages.${system} = exts-attrs // { ghidra-with-extensions = pkgs.callPackage ghidra-with-extensions {} exts; };
     overlays.default = _final: prev: {
