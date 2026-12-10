@@ -32,19 +32,21 @@
     aseprite
     godot_4-mono
     okteta
+    /*
     (ghidra.withExtensions (p: [
       pkgs.ghidra-extensions.gamecube-loader
       p.sleighdevtools
       p.gnudisassembler
     ]))
+    */
     /*
     (ghidra.withExtensions (p: [
       #p.gamecube-loader
       pkgs.ghidra-extensions.gamecube-loader
       p.sleighdevtools
     ]))
-    #ghidra
     */
+    ghidra
     rizin
     imhex
     /*
