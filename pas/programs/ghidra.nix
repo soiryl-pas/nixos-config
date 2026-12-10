@@ -12,5 +12,5 @@ let
     };
   };
 in {
-  #xdg.configFile = builtins.listToAttrs (map ghidra-extension-to-configFile ghidra-extensions);
+  xdg.configFile = builtins.listToAttrs (map ghidra-extension-to-configFile ghidra-extensions);
 }
