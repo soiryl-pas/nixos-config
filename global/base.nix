@@ -99,6 +99,7 @@
         support32Bit = true;
       };
       jack.enable = true;
+      /*
       wireplumber.extraConfig = {
         "11-bluetooth-policy" = {
           "wireplumber.settings" = {
@@ -106,6 +107,7 @@
           };
         };
       };
+      */
     };
 
     stirling-pdf = {
