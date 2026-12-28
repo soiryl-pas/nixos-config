@@ -76,6 +76,7 @@
     (callPackage ./lmms.nix {})
     rosegarden
     blender
+    heroic
 
     cdrtools
     kooha
