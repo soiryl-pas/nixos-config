@@ -108,6 +108,7 @@
       };
     };
 
+    # To reset the cache, delete /var/lib/private/stirling-pdf on root
     stirling-pdf = {
       enable = true;
       environment = { SERVER_PORT = 8081; };
